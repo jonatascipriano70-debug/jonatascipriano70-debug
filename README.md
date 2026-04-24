@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### 📊 Estatísticas do GitHub
+
+![Estatísticas do meu GitHub](https://github-readme-stats.vercel.app/api?username=jonatascipriano70-debug&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
+
+ 
